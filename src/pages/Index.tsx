@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
+import Navigation from '@/components/Navigation';
 import HeroSection from '@/components/HeroSection';
 import TripForm from '@/components/TripForm';
 import ItineraryPage from '@/components/ItineraryPage';
@@ -79,6 +80,9 @@ const Index = () => {
 
   return (
     <div className="min-h-screen">
+      {/* Navigation */}
+      <Navigation />
+      
       {/* Hero Section */}
       <HeroSection onStartPlanning={handleStartPlanning} />
       
